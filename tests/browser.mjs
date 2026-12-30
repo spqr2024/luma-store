@@ -101,8 +101,8 @@ for (const engine of [chromium, webkit]) {
     await navigate(p, "item/HALO-1");
     await p.click(".buy .cta");
     await p.click("header [aria-label=Bag]");
-    await p.waitForSelector("aside");
-    assert.match(await p.innerText("aside"), /350/);
+    await p.waitForSelector('main aside a[href="#checkout"]');
+    assert.match(await p.innerText("main aside"), /350/);
     await check(p);
     await p.click('main aside a[href="#checkout"]');
     await p.waitForSelector("#checkout");
