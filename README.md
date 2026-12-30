@@ -95,7 +95,7 @@ The local database uses port 55441 and stores data in .local/pg. The server list
 
 ## Compose alternative
 
-Use a separate checkout with Docker Compose v2 and Node for the initial secret generation. This path is configured for CI. The native Windows run is the locally verified path.
+Use a separate checkout with Docker Compose v2 and Node for the initial secret generation. GitHub Actions exercises Compose on Linux. The native setup above was verified on Windows.
 
 ```sh
 node scripts/init.mjs

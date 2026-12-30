@@ -104,7 +104,7 @@ for (const engine of [chromium, webkit]) {
     await p.waitForSelector("aside");
     assert.match(await p.innerText("aside"), /350/);
     await check(p);
-    await p.click("aside a.cta");
+    await p.click('main aside a[href="#checkout"]');
     await p.waitForSelector("#checkout");
     await check(p);
     await p.click("button[form=checkout]");

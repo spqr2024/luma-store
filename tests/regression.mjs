@@ -19,7 +19,7 @@ try {
   await p.goto(url + "products/BLOCK-1");
   await p.click(".buy .cta");
   await p.click("header [aria-label=Bag]");
-  await p.click("aside a.cta");
+  await p.click('main aside a[href="#checkout"]');
   await p.route("**/orders", loss, { times: 1 });
   await p.click("button[form=checkout]");
   await p.waitForSelector(".recover");

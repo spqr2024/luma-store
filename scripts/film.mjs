@@ -84,13 +84,13 @@ try {
     .click();
   await show("Add the $85 Halo lamp.", 3900, 200);
   await click("[aria-label=Bag]");
-  await page.waitForSelector("aside a");
+  await page.waitForSelector('main aside a[href="#checkout"]');
   await show(
     "02    $325 in goods + $25 delivery = $350. Shipping is free from $500.",
     5600,
     110,
   );
-  await click("aside a");
+  await click('main aside a[href="#checkout"]');
   await page.waitForSelector("#checkout");
   await show(
     "Use a fictional address and test email. No account or card required.",

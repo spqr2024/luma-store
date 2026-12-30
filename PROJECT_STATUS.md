@@ -24,7 +24,7 @@ Windows x64, Node 24.24.0, pnpm 11.25.0, Next.js 16.5.3, PostgreSQL 17.12. The c
 
 ## Remaining validation
 
-Docker Compose and hosted CI were not executed. Real devices, a screen reader review, public hosting and sustained production traffic remain untested. Review the remaining Lighthouse diagnostics on the intended host. The static build uses a browser simulation and offers no cross-device order sharing. The full service needs production authentication, transport, monitoring, payment integration and privacy controls before handling real customers. See [operations](docs/OPERATIONS.md).
+GitHub Actions built the Compose stack and passed the database and contention suites on Linux. [Latest workflow results](https://github.com/spqr2024/luma-store/actions/workflows/verify.yml) cover subsequent changes. The [hosted sandbox](https://spqr2024.github.io/luma-store/) passed the two-buyer, keyboard checkout and manager scenarios, plus the five-view accessibility and layout checks. Physical devices, a screen reader review and sustained production traffic remain untested. Review the remaining Lighthouse diagnostics on the intended host. The static build uses a browser simulation and offers no cross-device order sharing. The full service needs production authentication, transport, monitoring, payment integration and privacy controls before handling real customers. See [operations](docs/OPERATIONS.md).
 
 ## Code map
 

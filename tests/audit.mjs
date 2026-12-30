@@ -12,7 +12,9 @@ try {
   p.on("pageerror", (e) => errors.push(e.message));
   for (const path of ["home", "shop", "item/ALDER-2", "live", "manager"]) {
     await p.goto(url + "#" + path);
-    await p.waitForTimeout(950);
+    const screens = { home: ".hero", shop: "article", "item/ALDER-2": ".buy", live: ".duo", manager: ".ops" };
+    await p.waitForSelector(screens[path]);
+    await p.evaluate(()=>document.fonts.ready);
     await p.addScriptTag({ path: "node_modules/axe-core/axe.min.js" });
     const results = await p.evaluate(async () =>
       (

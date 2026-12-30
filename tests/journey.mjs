@@ -46,7 +46,7 @@ try {
   await page.goto(base + "/#item/FENN-1");
   await page.click(".buy .cta");
   await page.click("header [aria-label=Bag]");
-  await page.click("aside a.cta");
+  await page.click('main aside a[href="#checkout"]');
   await page.click("[form=checkout]");
   await page.click("text=Delay response");
   await page.waitForSelector("text=Waiting for a simulated response");

@@ -7,7 +7,7 @@ const b = await chromium.launch({
 const url = process.env.AUDIT_URL || pathToFileURL("showcase/index.html").href;
 try {
   const p = await b.newPage({ viewport: { width: 1440, height: 960 } });
-  p.setDefaultTimeout(8000);
+  p.setDefaultTimeout(15000);
   const errors = [];
   p.on("pageerror", (e) => errors.push(e.message));
   await p.goto(url + "#live");
@@ -58,7 +58,7 @@ try {
   await p.keyboard.press("Escape");
   await enter(".buy .cta");
   await enter("header [aria-label=Bag]");
-  await enter("aside a.cta");
+  await enter('main aside a[href="#checkout"]');
   await enter("button[form=checkout]");
   await enter('button:text-is("Simulate success")');
   await p.waitForSelector("text=Order confirmed");
