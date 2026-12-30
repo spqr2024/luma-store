@@ -1,0 +1,24 @@
+{
+  "version": "13.9.1",
+  "mode": "mobile",
+  "scores": {
+    "performance": 93,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+  },
+  "audits": [
+    "total-blocking-time",
+    "max-potential-fid",
+    "interactive",
+    "mainthread-work-breakdown",
+    "unsized-images",
+    "label-content-name-mismatch",
+    "unused-javascript",
+    "bf-cache",
+    "image-delivery-insight",
+    "legacy-javascript-insight",
+    "network-dependency-tree-insight",
+    "render-blocking-insight"
+  ]
+}

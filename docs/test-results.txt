@@ -1,0 +1,28 @@
+PASS inventory rollback, cents, quantities, stale price, test email
+PASS race, duplicate checkout, $350, access control, decline, event validation, deduplication and refund
+PASS fulfilment, expiry, late success, reconciliation, stock audit, guest link expiry
+PASS 100 concurrent calls, pool 10, 1 reservation, 99 conflicts, ms 349
+PASS replayed checkout and adjustment, key mismatch, archived snapshot
+PASS chromium 1440 / 768 / 360, navigation, filters, empty, URL, favorites, sold out, keyboard
+PASS mobile checkout, $350, decline and retry, guest and admin gates
+PASS manager lookup, packing, shipping, delivery, adjustment and history
+PASS webkit 1440 / 768 / 360, navigation, filters, empty, URL, favorites, sold out, keyboard
+PASS client secret scan
+PASS sorting, saved persistence and transfer, price reconfirmation, shortage and removal
+PASS persisted delayed payment, automatic settlement and refund status refresh
+PASS last unit receipt recovered after network failure and reload
+PASS archived SKU in both order views
+PASS stock adjustment survived a lost response and reload with a single movement
+PASS metrics and CSV
+PASS two order pages, email search, UTC period and populated overview
+PASS delayed payment recovered on server restart, manager session retained and revoked
+PASS two buyers, expiry, review during second hold, decline, replay, refund and reset
+PASS gallery, keyboard activation, sandbox checkout and manager
+PASS two buyers, expiry, review during second hold, decline, replay, refund and reset
+PASS gallery, keyboard activation, sandbox checkout and manager
+home []
+shop []
+item/ALDER-2 []
+live []
+manager []
+errors []

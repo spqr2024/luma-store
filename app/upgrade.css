@@ -1,0 +1,429 @@
+.photo img,
+.rooms img {
+  height: auto;
+}
+/* 1.1 */
+.labLink {
+  color: #47532b;
+  border: 1px solid #abb199;
+  border-radius: 30px;
+  padding: 7px 13px;
+}
+.finder {
+  max-width: 560px;
+  display: flex;
+  gap: 8px;
+  margin: 12px 0 24px;
+}
+.finder input {
+  margin: 0;
+}
+.gallery .primaryPic {
+  display: block;
+  position: relative;
+  max-width: 100%;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  cursor: zoom-in;
+  touch-action: pan-y;
+}
+.primaryPic span {
+  position: absolute;
+  bottom: 16px;
+  right: 16px;
+  background: #fffdf4;
+  padding: 6px 12px;
+  border-radius: 40px;
+}
+dialog {
+  border: 0;
+  background: #faf9f5;
+  color: inherit;
+  border-radius: 10px;
+  padding: 28px;
+  width: min(520px, 94vw);
+  overflow-wrap: anywhere;
+}
+dialog::backdrop {
+  background: #12180dbd;
+}
+.zoom {
+  width: min(87vh, 96vw);
+  max-height: 96dvh;
+  padding: 12px;
+}
+.zoom img {
+  object-fit: contain;
+  max-height: 79dvh;
+}
+.zoom > div {
+  display: flex;
+  justify-content: space-between;
+  margin: 12px;
+}
+.zoom button {
+  font-weight: 650;
+  max-width: 40%;
+}
+.buy .qty {
+  margin: 0;
+}
+.buy .cta {
+  justify-content: center;
+}
+.info details svg {
+  max-width: 340px;
+}
+.tableSpot {
+  right: 61%;
+  top: 74%;
+}
+.editorial {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  margin: 65px 0;
+}
+.editorial img {
+  height: 100%;
+  object-fit: cover;
+}
+.editorial aside {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: center;
+  border-radius: 0;
+}
+.editorial small {
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+.mini {
+  position: fixed;
+  right: 22px;
+  top: 114px;
+  z-index: 14;
+  width: min(400px, 92vw);
+  background: #fffef9;
+  box-shadow: 0 12px 60px #10130030;
+  padding: 22px;
+  animation: slide 0.35s ease-out;
+}
+.mini .line {
+  grid-template-columns: 55px 1fr auto;
+  font-size: 13px;
+}
+.mini .name {
+  font-size: 15px;
+}
+@keyframes slide {
+  from {
+    opacity: 0;
+    transform: translateX(22px);
+  }
+}
+.ops .filters.period {
+  margin: 14px 0;
+  gap: 14px;
+}
+.period label {
+  max-width: 180px;
+}
+.pager {
+  padding: 16px 0;
+  font-size: 14px;
+}
+.pager button {
+  padding: 8px;
+}
+.ops .metrics > div {
+  flex-wrap: wrap;
+}
+.ops .metrics strong {
+  font-size: 26px;
+}
+.ops .pill.cancelled,
+.pill.review,
+.pill.expired {
+  color: #882e14;
+  background: #f8e0ce;
+}
+.ops .pill.shipped,
+.pill.packing {
+  background: #d5e4ef;
+  color: #234a5c;
+}
+.timeline {
+  border-left: 2px solid #bfc5ac;
+  padding-left: 10px;
+}
+.ops .bar {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 10px;
+  margin: 15px 0;
+  font-size: 13px;
+}
+.bar b {
+  height: 12px;
+  background: #738359;
+  border-radius: 2px;
+}
+.recover {
+  max-width: 600px;
+  margin: 9vh auto;
+}
+.lab {
+  max-width: 1120px;
+  margin: auto;
+}
+.lab .heading {
+  margin: 40px 0 10px;
+}
+.lab h1 {
+  font-size: clamp(34px, 4.3vw, 64px);
+}
+.lab > p {
+  max-width: 690px;
+}
+.ledger {
+  display: grid;
+  grid-template-columns: 100px 2fr repeat(3, 1fr);
+  align-items: center;
+  gap: 20px;
+  border-radius: 12px;
+  background: #303c27;
+  padding: 20px;
+  color: #fafaf1;
+  margin: 24px 0;
+}
+.ledger img {
+  border-radius: 6px;
+}
+.ledger small {
+  color: #d7dec7;
+}
+.ledger strong {
+  font: 44px "Lora Variable";
+  line-height: 1.25;
+}
+.ledger > div:last-child {
+  color: #daed97;
+}
+.duo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+.duo aside {
+  padding: 24px;
+  background: #f0f0e9;
+  border: 1px solid #d8dacf;
+  border-radius: 12px;
+}
+.duo .owner {
+  border-color: #7d8962;
+  background: #e5ebd8;
+}
+.duo .row {
+  margin-bottom: 8px;
+}
+.feed {
+  margin-top: 26px;
+}
+.feed .entry {
+  justify-content: start;
+}
+.feed small {
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  align-self: start;
+}
+.heroText {
+  text-shadow: 0 1px 12px #26180780;
+}
+.heroText .cta {
+  text-shadow: none;
+}
+.hero:after {
+  background: linear-gradient(90deg, #211809be, #38291077 33%, transparent 71%);
+}
+.rooms span {
+  background: linear-gradient(transparent, #101407dc);
+}
+@media (max-width: 1030px) {
+  nav {
+    gap: 12px;
+  }
+  .tableSpot {
+    display: none;
+  }
+  .ops .metrics {
+    grid-template-columns: 1fr 1fr;
+  }
+  .ops .inventory .under {
+    margin-top: 7px;
+  }
+}
+@media (max-width: 850px) {
+  .gallery .primaryPic {
+    width: 74%;
+  }
+  .gallery .primaryPic img {
+    height: 100%;
+    object-fit: cover;
+  }
+  .editorial {
+    grid-template-columns: 1fr;
+  }
+  .editorial aside {
+    padding: 28px;
+  }
+  .labLink {
+    border: 0;
+    padding: 12px;
+  }
+  .duo {
+    gap: 10px;
+  }
+  .duo aside {
+    padding: 16px;
+  }
+  .ledger {
+    gap: 12px;
+    grid-template-columns: 64px 2fr repeat(3, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .hero:after {
+    background: linear-gradient(132deg, #211909cb, #21190966 54%, transparent);
+  }
+  .duo {
+    grid-template-columns: 1fr;
+  }
+  .ledger {
+    grid-template-columns: repeat(3, 1fr);
+    padding: 15px;
+  }
+  .ledger strong {
+    font-size: 30px;
+  }
+  .ledger > div:nth-child(2) {
+    grid-column: span 2;
+  }
+  .ledger img {
+    width: 65px;
+  }
+  .buy {
+    position: sticky;
+    bottom: 0;
+    padding: 10px 0;
+    background: #faf9f5;
+    gap: 5px;
+    z-index: 3;
+  }
+  .buy .cta {
+    font-size: 13px;
+    padding: 8px;
+  }
+  .buy .love {
+    width: 40px;
+    height: 40px;
+  }
+  .mini {
+    right: 4vw;
+    top: auto;
+    bottom: 18px;
+  }
+  .gallery .primaryPic span {
+    bottom: 10px;
+    right: 10px;
+    font-size: 12px;
+  }
+  .ops .filters.period label {
+    max-width: 145px;
+    min-width: 115px;
+  }
+  .period input {
+    font-size: 13px;
+    padding: 5px;
+  }
+  .ops .metrics strong {
+    font-size: 21px;
+  }
+  .desk .entry small {
+    font-size: 11px;
+  }
+  .desk .ticket h3 {
+    font-size: 20px;
+  }
+  .ledger small {
+    font-size: 12px;
+  }
+  .duo .cta {
+    min-height: 42px;
+  }
+  .info {
+    padding-bottom: 5px;
+  }
+  .editorial {
+    margin: 36px 0;
+  }
+  .lab h2 {
+    font-size: 24px;
+  }
+  .ops .filters {
+    align-items: center;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mini {
+    animation: none;
+  }
+}
+
+@media (max-width: 850px) {
+  .gallery {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 1fr);
+    align-items: start;
+    gap: 8px;
+  }
+  .gallery .primaryPic {
+    width: 100%;
+    aspect-ratio: 1;
+  }
+  .gallery > div {
+    width: 100%;
+    gap: 2px;
+  }
+  .gallery > div button {
+    padding: 1px;
+    width: 100%;
+  }
+  .gallery .primaryPic img {
+    object-fit: contain;
+  }
+}
+@media (max-width: 560px) {
+  .gallery {
+    display: block;
+  }
+  .gallery > div {
+    flex-direction: row;
+    gap: 6px;
+    margin-top: 6px;
+  }
+  .gallery > div button {
+    max-width: 24%;
+  }
+  .info {
+    padding-top: 18px;
+  }
+  .buy {
+    box-shadow: 0 -7px 10px #faf9f5c9;
+  }
+}

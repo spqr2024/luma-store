@@ -1,0 +1,10 @@
+.git
+.env
+.local
+.next
+node_modules
+*.log
+*.tsbuildinfo
+portfolio
+
+showcase

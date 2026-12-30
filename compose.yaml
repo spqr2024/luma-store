@@ -1,0 +1,29 @@
+name: luma-demo
+services:
+  db:
+    image: postgres:17.12-alpine
+    environment:
+      POSTGRES_DB: luma_demo
+      POSTGRES_USER: luma
+      POSTGRES_PASSWORD: ${PGPASSWORD:?Run node scripts/init.mjs}
+    volumes:
+      - warehouse:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL","pg_isready -U luma -d luma_demo"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+  shop:
+    build: .
+    env_file: .env
+    environment:
+      LISTEN_HOST: 0.0.0.0
+      PGHOST: db
+      PGPORT: 5432
+      PORT: 3180
+    ports: ["127.0.0.1:3180:3180"]
+    depends_on:
+      db:
+        condition: service_healthy
+volumes:
+  warehouse:

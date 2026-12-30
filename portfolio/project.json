@@ -1,0 +1,37 @@
+{
+  "slug": "luma-store",
+  "title": "Furniture Store with Checkout and Inventory Management",
+  "brand": "Luma Store",
+  "description": "A furniture storefront with a 15-minute stock hold, simulated payment recovery and a manager desk.",
+  "stack": [
+    "Next.js",
+    "TypeScript",
+    "Node.js",
+    "PostgreSQL",
+    "Playwright"
+  ],
+  "tags": [
+    "e-commerce",
+    "Next.js storefront",
+    "shopping cart",
+    "checkout",
+    "inventory management",
+    "order dashboard"
+  ],
+  "cover": "cover.jpg",
+  "video": "luma.mp4",
+  "caseStudy": "CASE.md",
+  "screenshots": [
+    "live.jpg",
+    "overview.jpg",
+    "manager.jpg",
+    "catalog.jpg",
+    "product.jpg",
+    "home-360.jpg",
+    "home-768.jpg"
+  ],
+  "publicDemo": "https://spqr2024.github.io/luma-store/",
+  "version": "1.1.0",
+  "preview": "preview.gif",
+  "interactiveDemo": "#live"
+}

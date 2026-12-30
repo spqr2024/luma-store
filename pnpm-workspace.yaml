@@ -1,0 +1,5 @@
+nodeLinker: hoisted
+allowBuilds:
+  '@embedded-postgres/windows-x64': true
+  sharp: true
+  esbuild: true

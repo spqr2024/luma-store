@@ -1,0 +1,38 @@
+name: Luma acceptance
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  checkout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      BROWSER_CHANNEL: chromium
+      NEXT_TELEMETRY_DISABLED: '1'
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24.24.0
+      - uses: pnpm/action-setup@v4
+      - run: pnpm install --frozen-lockfile
+      - run: node scripts/init.mjs && pnpm build
+      - run: docker compose config -q && docker compose up -d --build
+      - run: |
+          curl --fail --retry 35 --retry-delay 2 --retry-all-errors http://127.0.0.1:3180/catalog > /dev/null
+          docker compose exec -T shop node tests/business.mjs
+          docker compose exec -T shop node tests/load.mjs
+      - run: pnpm exec playwright install --with-deps chromium webkit
+      - run: pnpm run e2e
+      - run: |
+          node scripts/showcase.mjs
+          node tests/demo.mjs
+          node scripts/preview.mjs &
+          curl --fail --retry 8 --retry-connrefused http://127.0.0.1:3181/ > /dev/null
+          node tests/audit.mjs
+      - if: always()
+        run: docker compose down -v
