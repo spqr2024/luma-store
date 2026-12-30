@@ -1,5 +1,7 @@
 nodeLinker: hoisted
 allowBuilds:
+  # Linux runs PostgreSQL in Compose, so skip the embedded binary installer.
+  '@embedded-postgres/linux-x64': false
   '@embedded-postgres/windows-x64': true
   sharp: true
   esbuild: true

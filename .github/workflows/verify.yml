@@ -34,5 +34,5 @@ jobs:
           node scripts/preview.mjs &
           curl --fail --retry 8 --retry-connrefused http://127.0.0.1:3181/ > /dev/null
           node tests/audit.mjs
-      - if: always()
+      - if: always() && hashFiles('.env') != ''
         run: docker compose down -v
